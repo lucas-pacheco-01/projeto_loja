@@ -35,7 +35,9 @@ Siga estes passos para configurar e rodar o projeto em seu ambiente local.
 ### 1\. Pré-requisitos
 
   * **Servidor Local:** **XAMPP** (ou similar, como WAMP/MAMP) que forneça Apache, PHP e MySQL.
-  * **Composer:** Necessário para instalar as dependências do PHP.
+  * **Composer:** Necessário para instalar as dependências do projeto.
+      * 📥 **[Clique aqui para baixar o Composer](https://getcomposer.org/download/)**
+      * *Dica: Na instalação do Windows, basta clicar em "Next" até o fim. Ele deve detectar o seu PHP automaticamente.*
 
 ### 2\. Instalação
 
@@ -77,9 +79,11 @@ Siga estes passos para configurar e rodar o projeto em seu ambiente local.
 1.  Abra um terminal (CMD, PowerShell, etc.).
 2.  Navegue até a pasta do projeto: `cd C:\xampp\htdocs\projeto_loja\`
 3.  Execute o Composer para instalar as bibliotecas necessárias (como `phpdotenv`):
+   
     ```bash
     composer install
     ```
+   *(Isso criará a pasta `/vendor` no seu projeto).*
 
 ### 3\. Executando o Projeto
 
@@ -132,3 +136,4 @@ Para garantir que tudo está funcionando, siga este fluxo de teste:
           * A tabela `COMPRAS` deve ter um novo pedido.
           * A tabela `ITENS_COMPRA` deve ter os itens do pedido.
           * O `estoque` na tabela `PRODUTOS` deve ter diminuído.
+
